@@ -19,12 +19,12 @@ class CollisionController extends ChangeNotifier {
   }) {
     final laneWidth = screenSize.width / GameConstants.numberOfLanes;
     final carCenterX = (carLane * laneWidth) + (laneWidth / 2);
-    final carY = 100; // Car's bottom position
+    final carY = 100.0; // Car's bottom position
     
     // Check collision with answer options
     for (int i = 0; i < answers.length; i++) {
       final optionCenterX = (i * laneWidth) + (laneWidth / 2);
-      final optionY = 200; // Option's top position
+      final optionY = 200.0; // Option's top position
       
       // Simple collision detection
       final horizontalDistance = (carCenterX - optionCenterX).abs();

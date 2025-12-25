@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'dart:math' as dart_math;
 import '../models/collision_model.dart';
 
 class HitEffectWidget extends StatefulWidget {
@@ -111,8 +112,8 @@ class _HitEffectWidgetState extends State<HitEffectWidget>
                       ...List.generate(8, (index) {
                         final angle = (index * 45) * (3.14159 / 180);
                         final distance = 30 + (_scaleAnimation.value * 20);
-                        final x = 50 + (distance * cos(angle));
-                        final y = 50 + (distance * sin(angle));
+                        final x = 50 + (distance * dart_math.cos(angle));
+                        final y = 50 + (distance * dart_math.sin(angle));
                         
                         return Positioned(
                           left: x - 3,
@@ -165,23 +166,3 @@ class _HitEffectWidgetState extends State<HitEffectWidget>
     );
   }
 }
-
-double cos(double radians) {
-  return radians.cos();
-}
-
-double sin(double radians) {
-  return radians.sin();
-}
-
-extension on double {
-  double cos() {
-    return dart_math.cos(this);
-  }
-  
-  double sin() {
-    return dart_math.sin(this);
-  }
-}
-
-import 'dart:math' as dart_math;

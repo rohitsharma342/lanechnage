@@ -165,7 +165,7 @@ class _OptionTargetWidgetState extends State<OptionTargetWidget>
                         style: TextStyle(
                           color: widget.isHit
                               ? Colors.white
-                              : AppColors.textPrimary,
+                              : Colors.white,
                           fontSize: 16,
                           fontWeight: FontWeight.bold,
                         ),
